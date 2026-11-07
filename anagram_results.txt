@@ -1,0 +1,317 @@
+
+AAAABBIRRST
+  2-word : barista arab, barabara its, arabia brats, barbara sita, arata rabbis, bastia barra, babar arista, arriba basta
+
+AAACDEGHHHILMPRS
+
+AABCIILPTY
+  exact  : capability
+
+AABDEHNNOORRSTTUY
+  2-word : boundary northeast, transboundary theo, debutants honorary, bryanston authored, hanbury detonators, tyrannosaur hotbed, starbound raytheon, nanotubes hydrator
+
+AABDORRST
+  exact  : starboard
+
+AADEILPSS
+  exact  : palisades
+  +1     : assailed(+p), palisade(+s)
+
+AADERRSUVY
+  +1     : adversary(+u)
+  2-word : ready varus, dara survey, arrayed suv, vada surrey, vader surya, duras avery, dreary uavs, audrey vars
+
+AADIMNTU
+  exact  : adiantum
+  -1     : tamilnadu(-l)
+
+AADMNNOT
+  +1     : montana(+d), madonna(+t)
+  -1     : damnation(-i)
+  2-word : and monta, manda not, damn nato, mad anton, mana dont, adnan tom, donat man, damon tan
+
+AAEEEHLNOOPRRSSTTTT
+  2-word : trehalose protestant, tolerates stanthorpe, teetotalers sharpton, athelstane protestor, tolerate snapshotter, thanatos teleporters, anthesterol prostate, anteprostate holster
+
+AAGJRTU
+  exact  : gujarat
+  +1     : jaguar(+t), gujrat(+a)
+  -1     : gujarati(-i)
+
+AAKNSS
+  exact  : kansas
+  +1     : sansa(+k)
+
+ABBDEELOSSSU
+  2-word : based blouses, bases doubles, basses double, blau obsessed, abused lesbos, baubles doses, abbesses loud, usable bossed
+
+ABEEGLNSTW
+  2-word : bengal west, angeles btw, agents blew, bagels went, stable gwen, bengals wet, wants glebe, tangles web
+
+ABIIILNSTTY
+  exact  : instability
+
+ABOW
+  +1     : bow(+a), boa(+w), bao(+w), wba(+o), abo(+w), oba(+w), wbo(+a), baw(+o)
+
+ACCGRUX
+
+ACDENO
+  exact  : deacon
+  +1     : dance(+o), ocean(+d), canoe(+d), anode(+c), conde(+a), doane(+c), caned(+o), caden(+o)
+  -1     : deacons(-s), macedon(-m), celadon(-l), caledon(-l)
+
+ACEILP
+  exact  : plaice
+  +1     : place(+i), alice(+p), celia(+p), leica(+p), capel(+i), picea(+l)
+  -1     : special(-s), replica(-r), pelican(-n), caliper(-r), pelagic(-g)
+
+ACFINRRRSTTUU
+  -1     : infrastructure(-e)
+  2-word : currants fruit, currant fruits, franc triturus, trifuran crust
+
+ACRX
+  +1     : car(+x), arc(+x), rca(+x), rac(+x), cra(+x), acr(+x), arx(+c)
+  -1     : carex(-e)
+
+AEEFGIKNPRRR
+  2-word : parking refer, parker finger, pak referring, raking prefer, park refering, freaking repr, kerrigan perf, farrer peking
+
+AEEHNV
+  exact  : heaven
+  +1     : haven(+e), heave(+n), veena(+h), neave(+h)
+  -1     : heavens(-s)
+
+AEGHRT
+  exact  : gather, gareth
+  +1     : great(+h), heart(+g), earth(+g), garth(+e), greta(+h), grate(+h), hater(+g), herat(+g)
+  -1     : gathers(-s), gaither(-i), hegarty(-y), hagerty(-y), gerhart(-r)
+
+AEGILNRST
+  exact  : triangles, integrals, gnarliest
+  +1     : stealing(+r), relating(+s), sterling(+a), integral(+s), triangle(+s), altering(+s), genitals(+r), strangle(+i)
+  -1     : generalist(-e), plastering(-p), earthlings(-h), singletary(-y)
+
+AEHHLT
+  exact  : health
+  +1     : heath(+l), lathe(+h)
+  -1     : healthy(-y), ehealth(-e), mhealth(-m)
+
+AEIINST
+  exact  : iniesta
+  +1     : sainte(+i), sentai(+i)
+  -1     : vanities(-v), sanitize(-z), taliesin(-l)
+
+AEILLNPSU
+  +1     : pinellas(+u), spillane(+u)
+  2-word : paul lines, alien plus, all supine, plane luis, plans lieu, las lineup, nail pulse, pauls line
+
+AEQRSU
+  exact  : square
+  +1     : sauer(+q)
+  -1     : squares(-s), squared(-d), quakers(-k), marques(-m), quarles(-l)
+
+AGIJLOOT
+  2-word : jail goto, ajit logo, alot goji, taj igloo, joao gilt, italo jog, liga tojo, iago jolt
+
+AHTU
+  exact  : utah, auth, haut, tahu
+  +1     : hat(+u), hut(+a), tha(+u), tau(+h), hua(+t), thu(+a), ath(+u), uta(+h)
+  -1     : haunt(-n), haute(-e), aught(-g), haupt(-p), mutha(-m)
+
+AIIIIJJLNSSTTUV
+
+AIIM
+  exact  : imai
+  +1     : aim(+i), mia(+i), mai(+i), ami(+i), ima(+i), iam(+i), mii(+a), iia(+m)
+  -1     : miami(-m), mirai(-r), raimi(-r), amiri(-r), imani(-n), aiims(-s), amici(-c), itami(-t)
+
+AIINSSSTTUX
+  2-word : saint sixtus, sustain stix, sustains tix, sanitist sux
+
+AIMMOS
+  exact  : mimosa, maoism, amisom
+  +1     : imams(+o), sammi(+o)
+  -1     : massimo(-s), mimosas(-s)
+
+AIX
+  exact  : xia, aix
+  +1     : ai(+x), xi(+a), ia(+x), ix(+a), ax(+i), xa(+i)
+  -1     : taxi(-t), axis(-s), xiao(-o), maxi(-m), imax(-m), xavi(-v), xian(-n), alix(-l)
+
+AMNY
+  exact  : many
+  +1     : any(+m), may(+n), man(+y), amy(+n), nam(+y), yan(+m), nay(+m), yam(+n)
+  -1     : manly(-l), manny(-n), mandy(-d), mayan(-a), lyman(-l), mayne(-e), hyman(-h), wyman(-w)
+
+AORTY
+  exact  : ryota
+  +1     : troy(+a), tory(+a), tray(+o), arty(+o), taro(+y), tyra(+o), rota(+y), tora(+y)
+  -1     : taylor(-l), rotary(-r), notary(-n), ayrton(-n), torbay(-b)
+
+AST
+  exact  : sat, tsa, sta, ast, tas, ats
+  +1     : as(+t), at(+s), st(+a), sa(+t), ta(+s), ts(+a)
+  -1     : last(-l), past(-p), stay(-y), star(-r), east(-e), fast(-f), seat(-e), cast(-c)
+
+BEQSSTUU
+  exact  : busquets
+
+CCDNOOTU
+  +1     : conduct(+o), coconut(+d)
+  -1     : conductor(-r)
+  2-word : doc count, condo cut, duct coon, unodc oct, coc donut, doco cunt, docu cont, cnc outdo
+
+CCILR
+  +1     : icrc(+l), circ(+l), clic(+r)
+  -1     : circle(-e), cleric(-e)
+
+CDENOOS
+  +1     : second(+o), condos(+e), codons(+e)
+  -1     : consoled(-l), condones(-n)
+
+CEIMNOWX
+  2-word : comix new, come winx, comex win, cowen mix, xcom wine, ecw mixon, wince mox, nwc moxie
+
+CEINOPRSSUX
+  +1     : percussion(+x), excursions(+p), supersonic(+x)
+  2-word : process unix, corps unisex, precious nsx, coprinus sex, unsc proxies, conspire sux, incurs expos, scorpius nex
+
+CEMRRUY
+  exact  : mercury
+
+CIIMTV
+  exact  : victim
+  -1     : victims(-s)
+
+CORSS
+  exact  : cross
+  +1     : ross(+c), orcs(+s), socs(+r), cros(+s), scor(+s), csos(+r), coss(+r)
+  -1     : across(-a), scores(-e), oscars(-a), crosse(-e), scours(-u), scorns(-n)
+
+DIRT
+  exact  : dirt
+  +1     : rid(+t), tri(+d), dir(+t), dit(+r), rtd(+i), rti(+d), rit(+d), dri(+t)
+  -1     : third(-h), tried(-e), tired(-e), dirty(-y), drift(-f), triad(-a), droit(-o), trudi(-u)
+
+DNOW
+  exact  : down
+  +1     : now(+d), own(+d), won(+d), don(+w), nod(+w), dow(+n), nwo(+d), wod(+n)
+  -1     : owned(-e), wound(-u), downs(-s), drown(-r), downy(-y), endow(-e), downe(-e), woden(-e)
+
+EEFIR
+  exact  : freie
+  +1     : free(+i), fire(+e), reef(+i), erie(+f), rife(+e), frei(+e), eire(+f), refi(+e)
+  -1     : relief(-l), fierce(-c), refine(-n), fergie(-g), frieze(-z), faerie(-a), kiefer(-k), recife(-c)
+
+EEHLTVW
+  +1     : twelve(+h)
+
+EEHRT
+  exact  : there, three, ether
+  +1     : here(+t), tree(+h), thee(+r), ther(+e), rhee(+t), tere(+h), heer(+t), etre(+h)
+  -1     : either(-i), theres(-s), esther(-s), heater(-a), theyre(-y), hester(-s), threes(-s), tether(-t)
+
+EEIMSS
+  +1     : seems(+i), messi(+e), semis(+e), mises(+e), essie(+m), messe(+i)
+  -1     : nemesis(-n), siemens(-n), siamese(-a), messier(-r), semites(-t), meissen(-n)
+
+EFL
+  exact  : elf, efl, fel, lef
+  +1     : el(+f), le(+f), fl(+e), fe(+l), lf(+e), ef(+l)
+  -1     : life(-i), feel(-e), left(-t), self(-s), felt(-t), fell(-l), file(-i), fuel(-u)
+
+EHMO
+  exact  : home
+  +1     : moe(+h), meh(+o), oem(+h), hoe(+m), emo(+h), hem(+o), ohm(+e), hom(+e)
+  -1     : homes(-s), homer(-r), homie(-i), chemo(-c), moshe(-s), homme(-m), homey(-y), holme(-l)
+
+EHNORT
+  exact  : throne, thorne, hornet, theron, nother
+  +1     : other(+n), north(+e), notre(+h), thorn(+e), tenor(+h), horne(+t), heron(+t), toner(+h)
+  -1     : another(-a), thrones(-s), shorten(-s), hornets(-s), thereon(-e), norther(-r), thorney(-y)
+
+EINN
+  exact  : nine, nein, nien
+  +1     : inn(+e), ein(+n), ine(+n), nie(+n), nin(+e), nei(+n), nen(+i), eni(+n)
+  -1     : inner(-r), annie(-a), linen(-l), lenin(-l), ennis(-s), benin(-b), innes(-s), nines(-s)
+
+ENRT
+  exact  : rent, tern, tren
+  +1     : ten(+r), net(+r), ren(+t), ent(+r), ter(+n), ret(+n), tre(+n), rte(+n)
+  -1     : enter(-e), entry(-y), trend(-d), inter(-i), stern(-s), trent(-t), brent(-b), notre(-o)
+
+ESTW
+  exact  : west, stew, wets
+  +1     : set(+w), wet(+s), est(+w), wes(+t), sew(+t), ste(+w), tes(+w), ets(+w)
+  -1     : sweet(-e), waste(-a), sweat(-a), swept(-p), stowe(-o), toews(-o), wests(-s), stews(-s)
+
+FIRST
+  exact  : first, rifts, frist
+  +1     : fits(+r), stir(+f), fist(+r), rift(+s), tris(+f), sift(+r), firs(+t), ifrs(+t)
+  -1     : fruits(-u), strife(-e), drifts(-d), firsts(-s), flirts(-l), fortis(-o), shrift(-h), frites(-e)
+
+GHIRT
+  exact  : right, girth
+  +1     : grit(+h), ight(+r), trig(+h), righ(+t), tigh(+r)
+  -1     : rights(-s), bright(-b), wright(-w), fright(-f), righty(-y), aright(-a)
+
+GIMNNOWY
+  +1     : wyoming(+n)
+  2-word : wing mony, wyong min, gwynn imo, ginny mow, owing nym, gwyn omni, ying mown, mingo wyn
+
+GO
+  exact  : go, og
+  +1     : o(+g), g(+o)
+  -1     : got(-t), god(-d), ago(-a), dog(-d), log(-l), gop(-p), omg(-m), ego(-e)
+
+HOSTU
+  exact  : south, shout
+  +1     : shot(+u), thus(+o), shut(+o), host(+u), thou(+s), outs(+h), huts(+o), oust(+h)
+  -1     : sought(-g), mouths(-m), youths(-y), shouts(-s), huston(-n), upshot(-p), souths(-s), hutson(-n)
+
+HPU
+  exact  : phu, hup, puh
+  +1     : up(+h), uh(+p), hp(+u), ph(+u), hu(+p), pu(+h)
+  -1     : push(-s), hump(-m), pugh(-g), pbuh(-b), chup(-c), puth(-t)
+
+IILNOSV
+  exact  : violins
+  +1     : vision(+l), violin(+s), silvio(+n)
+
+IPTTU
+  +1     : pitt(+u), putt(+i), ttip(+u), tipu(+t)
+  -1     : pruitt(-r), puttin(-n)
+
+IX
+  exact  : xi, ix
+  +1     : i(+x), x(+i)
+  -1     : six(-s), fix(-f), mix(-m), xii(-i), xvi(-v), xiv(-v), dix(-d), nix(-n)
+
+MOO
+  exact  : moo, omo, oom
+  +1     : mo(+o), oo(+m), om(+o)
+  -1     : room(-r), moon(-n), mood(-d), boom(-b), zoom(-z), doom(-d), homo(-h), mono(-n)
+
+NSU
+  exact  : sun, uns, nus, usn, nsu, snu
+  +1     : us(+n), un(+s), su(+n), nu(+s), ns(+u), sn(+u)
+  -1     : runs(-r), guns(-g), nuts(-t), sung(-g), sunk(-k), spun(-p), suns(-s), nuns(-n)
+
+OPRT
+  exact  : port, prot, trop, torp
+  +1     : top(+r), pro(+t), pot(+r), opt(+r), rot(+p), tor(+p), por(+t), pto(+r)
+  -1     : sport(-s), ports(-s), troop(-o), porto(-o), proto(-o), porte(-e), trope(-e), petro(-e)
+
+SW
+  exact  : sw, ws
+  +1     : s(+w), w(+s)
+  -1     : was(-a), saw(-a), nsw(-n), wes(-e), sew(-e), sow(-o), wis(-i), aws(-a)
+
+T
+  exact  : t
+  -1     : to(-o), it(-i), at(-a), st(-s), tv(-v), et(-e), ft(-f), th(-h)
+
+V
+  exact  : v
+  -1     : tv(-t), vs(-s), ve(-e), iv(-i), va(-a), vi(-i), vr(-r), vp(-p)
