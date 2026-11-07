@@ -13,7 +13,9 @@ Python tools for solving a "Pressure Points" puzzle: 75 alphabetized letter bank
 
 ## Status
 
-The extraction points to the Flemish Diamond (Antwerp is the missing corner) and Antwerp's rough-diamond bourse, giving **ANTWERPSCHE DIAMANTKRING** (11 12). That answer was reported as **not accepted**, so the final step is unconfirmed. The code checks the anagram and grouping mechanics. The theme and group choices were made by hand.
+**Solved — answer accepted: ANTWERPSCHE DIAMANTKRING** (11 12).
+
+Leuven, Ghent and Brussels are three corners of the Flemish Diamond, with Antwerp the missing fourth. "Newest rough exchange" points to Antwerp's youngest bourse (1929), which is also the only one dedicated to rough diamonds. The code checks the anagram and grouping mechanics. The theme and group choices were made by hand.
 
 ## Usage
 
